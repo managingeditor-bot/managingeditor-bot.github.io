@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://managingeditor-bot.github.io/sitemap.xml
